@@ -1,0 +1,19 @@
+group,end_value,end_value_with_interest_on_cash,max_drawdown_pct,trades,win_pct,run,optionomega_run_id
+"His dates: May 16, 2022 to October 23, 2026",336151,376745.84,-18.61,1068,72.8,H-C,idYzALCHeBBP0e59leco
+"His dates: May 16, 2022 to October 23, 2026",330941,367223.12,-14.43,985,73,H-C-EV,JclOsK5sUzLsEAkxC3Je
+"His dates: May 16, 2022 to October 23, 2026",113317,136159.38,-1.75,1068,72.8,H-1,MF6JH2PC7aLBuGGGaeqn
+"His dates: May 16, 2022 to October 23, 2026",113037,135632.28,-1.48,985,73,H-1-EV,KyHSzn2heND7uFm993X7
+"To date: May 16, 2022 to November 27, 2026",312459,354525.13,-18.61,1092,72.7,D-C,Tg7Ou4jTeltSCRXRx3U9
+"To date: May 16, 2022 to November 27, 2026",298724,336414.23,-19.63,1007,72.8,D-C-EV,uf76z353L2f9uPRAxOmj
+"To date: May 16, 2022 to November 27, 2026",112672,136060.07,-1.75,1092,72.7,D-1,FK8TeERiaUBObXfo9AMN
+"To date: May 16, 2022 to November 27, 2026",112080,135218.01,-1.9,1007,72.8,D-1-EV,NYzuS4zuBn0nPIZbv7u7
+"To date, with fees and slippage",270126.7,309098.02,-18.88,1092,72.6,D-C-F,7p4K5UHYiDfWXubZA1rB
+"To date, with fees and slippage",238494.8,275073.44,-19.68,1092,72.6,D-C-F-S5,iSBUJYWIyMF22NTpe4p1
+"To date, with fees and slippage",213227.9,247811.44,-19.79,1092,72.6,D-C-F-S10,uUkan3bn5b34LybaBwzM
+"To date, with fees and slippage",263102.8,298407.02,-19.84,1007,72.8,D-C-EV-F,CwnczPfqJCTZE14PL97w
+"To date, with fees and slippage",230536.7,263558.42,-20.06,1007,72.8,D-C-EV-F-S5,rSvBItL8AN9wUKezzDug
+"To date, with fees and slippage",205760,236929.14,-20.35,1007,72.8,D-C-EV-F-S10,zGo1ouWwW9iFRyFq10tH
+Sized within standard margin (addendum),314505.0,354763.26,-14.37,1068,,P-MARGIN-H,
+Sized within standard margin (addendum),295954.0,331811.59,-14.1,985,,P-MARGIN-H-EV,
+Sized within standard margin (addendum),297412.0,339062.35,-14.72,1092,,P-MARGIN-D,
+Sized within standard margin (addendum),207986.7,242407.39,-15.57,1092,,P-MARGIN-D-F-S10,

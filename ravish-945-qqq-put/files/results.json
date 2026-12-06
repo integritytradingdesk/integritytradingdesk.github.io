@@ -1,0 +1,899 @@
+{
+  "generated": "2026-12-04T21:35:19",
+  "runs": {
+    "H-C": {
+      "window_end": "2026-10-23",
+      "end": 336151,
+      "cagr": 31.37,
+      "maxDD": -18.61,
+      "sharpe": 1.39,
+      "trades": 1068,
+      "win%": 72.8,
+      "avgWinLot": 80.22,
+      "avgLossLot": -169.28,
+      "avgLot": 12.47,
+      "worstDay": {
+        "date": "2026-06-10",
+        "loss": -16962.0,
+        "pctOfAccount": -5.11,
+        "contracts": 33
+      },
+      "longestLosingStreak": 4,
+      "closedBy": {
+        "Profit Target": 585,
+        "Stop Loss": 246,
+        "Exited at Specified Time": 237
+      },
+      "years": {
+        "2022": 17.88,
+        "2023": 31.77,
+        "2024": 28.35,
+        "2025": 32.92,
+        "2026": 26.85
+      }
+    },
+    "H-C-EV": {
+      "window_end": "2026-10-23",
+      "end": 330941,
+      "cagr": 30.91,
+      "maxDD": -14.43,
+      "sharpe": 1.47,
+      "trades": 985,
+      "win%": 73,
+      "avgWinLot": 79.16,
+      "avgLossLot": -164.96,
+      "avgLot": 13.24,
+      "worstDay": {
+        "date": "2026-06-25",
+        "loss": -12731.0,
+        "pctOfAccount": -4.37,
+        "contracts": 29
+      },
+      "longestLosingStreak": 4,
+      "closedBy": {
+        "Profit Target": 539,
+        "Stop Loss": 228,
+        "Exited at Specified Time": 218
+      },
+      "years": {
+        "2022": 15.81,
+        "2023": 23.55,
+        "2024": 22.17,
+        "2025": 24.24,
+        "2026": 52.38
+      }
+    },
+    "H-1": {
+      "window_end": "2026-10-23",
+      "end": 113317,
+      "cagr": 2.85,
+      "maxDD": -1.75,
+      "sharpe": -0.07,
+      "trades": 1068,
+      "win%": 72.8,
+      "avgWinLot": 80.22,
+      "avgLossLot": -169.28,
+      "avgLot": 12.47,
+      "worstDay": {
+        "date": "2025-04-10",
+        "loss": -542.0,
+        "pctOfAccount": -0.5,
+        "contracts": 1
+      },
+      "longestLosingStreak": 4,
+      "closedBy": {
+        "Profit Target": 585,
+        "Stop Loss": 246,
+        "Exited at Specified Time": 237
+      },
+      "years": {
+        "2022": 1.84,
+        "2023": 2.88,
+        "2024": 2.6,
+        "2025": 2.92,
+        "2026": 2.43
+      }
+    },
+    "H-1-EV": {
+      "window_end": "2026-10-23",
+      "end": 113037,
+      "cagr": 2.8,
+      "maxDD": -1.48,
+      "sharpe": -0.13,
+      "trades": 985,
+      "win%": 73,
+      "avgWinLot": 79.16,
+      "avgLossLot": -164.96,
+      "avgLot": 13.24,
+      "worstDay": {
+        "date": "2025-04-08",
+        "loss": -537.0,
+        "pctOfAccount": -0.5,
+        "contracts": 1
+      },
+      "longestLosingStreak": 4,
+      "closedBy": {
+        "Profit Target": 539,
+        "Stop Loss": 228,
+        "Exited at Specified Time": 218
+      },
+      "years": {
+        "2022": 1.58,
+        "2023": 2.23,
+        "2024": 2.13,
+        "2025": 2.3,
+        "2026": 4.18
+      }
+    },
+    "D-C": {
+      "window_end": "2026-11-27",
+      "end": 312459,
+      "cagr": 28.53,
+      "maxDD": -18.61,
+      "sharpe": 1.23,
+      "trades": 1092,
+      "win%": 72.7,
+      "avgWinLot": 81.73,
+      "avgLossLot": -175.25,
+      "avgLot": 11.6,
+      "worstDay": {
+        "date": "2026-06-10",
+        "loss": -16962.0,
+        "pctOfAccount": -5.11,
+        "contracts": 33
+      },
+      "longestLosingStreak": 4,
+      "closedBy": {
+        "Profit Target": 596,
+        "Stop Loss": 254,
+        "Exited at Specified Time": 242
+      },
+      "years": {
+        "2022": 17.88,
+        "2023": 31.77,
+        "2024": 28.35,
+        "2025": 32.92,
+        "2026": 17.91
+      }
+    },
+    "D-C-EV": {
+      "window_end": "2026-11-27",
+      "end": 298724,
+      "cagr": 27.26,
+      "maxDD": -19.63,
+      "sharpe": 1.26,
+      "trades": 1007,
+      "win%": 72.8,
+      "avgWinLot": 80.62,
+      "avgLossLot": -171.58,
+      "avgLot": 12,
+      "worstDay": {
+        "date": "2026-11-20",
+        "loss": -14504.0,
+        "pctOfAccount": -5.02,
+        "contracts": 28
+      },
+      "longestLosingStreak": 4,
+      "closedBy": {
+        "Profit Target": 549,
+        "Stop Loss": 236,
+        "Exited at Specified Time": 222
+      },
+      "years": {
+        "2022": 15.81,
+        "2023": 23.55,
+        "2024": 22.17,
+        "2025": 24.24,
+        "2026": 37.54
+      }
+    },
+    "D-1": {
+      "window_end": "2026-11-27",
+      "end": 112672,
+      "cagr": 2.66,
+      "maxDD": -1.75,
+      "sharpe": -0.16,
+      "trades": 1092,
+      "win%": 72.7,
+      "avgWinLot": 81.73,
+      "avgLossLot": -175.25,
+      "avgLot": 11.6,
+      "worstDay": {
+        "date": "2025-04-10",
+        "loss": -542.0,
+        "pctOfAccount": -0.5,
+        "contracts": 1
+      },
+      "longestLosingStreak": 4,
+      "closedBy": {
+        "Profit Target": 596,
+        "Stop Loss": 254,
+        "Exited at Specified Time": 242
+      },
+      "years": {
+        "2022": 1.84,
+        "2023": 2.88,
+        "2024": 2.6,
+        "2025": 2.92,
+        "2026": 1.84
+      }
+    },
+    "D-1-EV": {
+      "window_end": "2026-11-27",
+      "end": 112080,
+      "cagr": 2.54,
+      "maxDD": -1.9,
+      "sharpe": -0.26,
+      "trades": 1007,
+      "win%": 72.8,
+      "avgWinLot": 80.62,
+      "avgLossLot": -171.58,
+      "avgLot": 12,
+      "worstDay": {
+        "date": "2025-04-08",
+        "loss": -537.0,
+        "pctOfAccount": -0.5,
+        "contracts": 1
+      },
+      "longestLosingStreak": 4,
+      "closedBy": {
+        "Profit Target": 549,
+        "Stop Loss": 236,
+        "Exited at Specified Time": 222
+      },
+      "years": {
+        "2022": 1.58,
+        "2023": 2.23,
+        "2024": 2.13,
+        "2025": 2.3,
+        "2026": 3.3
+      }
+    },
+    "D-C-F": {
+      "window_end": "2026-11-27",
+      "end": 270126.7,
+      "cagr": 24.47,
+      "maxDD": -18.88,
+      "sharpe": 1.07,
+      "trades": 1092,
+      "win%": 72.6,
+      "avgWinLot": 80.54,
+      "avgLossLot": -175.96,
+      "avgLot": 10.3,
+      "worstDay": {
+        "date": "2026-06-10",
+        "loss": -14943.7,
+        "pctOfAccount": -5.13,
+        "contracts": 29
+      },
+      "longestLosingStreak": 4,
+      "closedBy": {
+        "Profit Target": 596,
+        "Stop Loss": 254,
+        "Exited at Specified Time": 242
+      },
+      "years": {
+        "2022": 16.56,
+        "2023": 27.07,
+        "2024": 24.46,
+        "2025": 28.36,
+        "2026": 14.15
+      }
+    },
+    "D-C-F-S5": {
+      "window_end": "2026-11-27",
+      "end": 238494.8,
+      "cagr": 21.1,
+      "maxDD": -19.68,
+      "sharpe": 0.92,
+      "trades": 1092,
+      "win%": 72.6,
+      "avgWinLot": 80.54,
+      "avgLossLot": -180.21,
+      "avgLot": 9.14,
+      "worstDay": {
+        "date": "2026-06-10",
+        "loss": -13527.8,
+        "pctOfAccount": -5.16,
+        "contracts": 26
+      },
+      "longestLosingStreak": 4,
+      "closedBy": {
+        "Profit Target": 596,
+        "Stop Loss": 254,
+        "Exited at Specified Time": 242
+      },
+      "years": {
+        "2022": 15.38,
+        "2023": 23.3,
+        "2024": 21.05,
+        "2025": 24.83,
+        "2026": 10.94
+      }
+    },
+    "D-C-F-S10": {
+      "window_end": "2026-11-27",
+      "end": 213227.9,
+      "cagr": 18.15,
+      "maxDD": -19.79,
+      "sharpe": 0.79,
+      "trades": 1092,
+      "win%": 72.6,
+      "avgWinLot": 80.54,
+      "avgLossLot": -184.46,
+      "avgLot": 7.98,
+      "worstDay": {
+        "date": "2026-06-10",
+        "loss": -12081.9,
+        "pctOfAccount": -5.13,
+        "contracts": 23
+      },
+      "longestLosingStreak": 4,
+      "closedBy": {
+        "Profit Target": 596,
+        "Stop Loss": 254,
+        "Exited at Specified Time": 242
+      },
+      "years": {
+        "2022": 14.35,
+        "2023": 20.54,
+        "2024": 17.6,
+        "2025": 20.78,
+        "2026": 8.92
+      }
+    },
+    "D-C-EV-F": {
+      "window_end": "2026-11-27",
+      "end": 263102.8,
+      "cagr": 23.75,
+      "maxDD": -19.84,
+      "sharpe": 1.11,
+      "trades": 1007,
+      "win%": 72.8,
+      "avgWinLot": 79.32,
+      "avgLossLot": -172.88,
+      "avgLot": 10.7,
+      "worstDay": {
+        "date": "2026-11-20",
+        "loss": -12982.5,
+        "pctOfAccount": -5.09,
+        "contracts": 25
+      },
+      "longestLosingStreak": 4,
+      "closedBy": {
+        "Profit Target": 549,
+        "Stop Loss": 236,
+        "Exited at Specified Time": 222
+      },
+      "years": {
+        "2022": 14.43,
+        "2023": 19.92,
+        "2024": 19.12,
+        "2025": 20.37,
+        "2026": 33.72
+      }
+    },
+    "D-C-EV-F-S5": {
+      "window_end": "2026-11-27",
+      "end": 230536.7,
+      "cagr": 20.2,
+      "maxDD": -20.06,
+      "sharpe": 0.93,
+      "trades": 1007,
+      "win%": 72.8,
+      "avgWinLot": 79.32,
+      "avgLossLot": -177.18,
+      "avgLot": 9.52,
+      "worstDay": {
+        "date": "2026-11-20",
+        "loss": -11534.6,
+        "pctOfAccount": -5.16,
+        "contracts": 22
+      },
+      "longestLosingStreak": 4,
+      "closedBy": {
+        "Profit Target": 549,
+        "Stop Loss": 236,
+        "Exited at Specified Time": 222
+      },
+      "years": {
+        "2022": 12.98,
+        "2023": 17.03,
+        "2024": 15.31,
+        "2025": 15.9,
+        "2026": 30.45
+      }
+    },
+    "D-C-EV-F-S10": {
+      "window_end": "2026-11-27",
+      "end": 205760,
+      "cagr": 17.23,
+      "maxDD": -20.35,
+      "sharpe": 0.79,
+      "trades": 1007,
+      "win%": 72.8,
+      "avgWinLot": 79.32,
+      "avgLossLot": -181.49,
+      "avgLot": 8.35,
+      "worstDay": {
+        "date": "2026-11-20",
+        "loss": -10586.0,
+        "pctOfAccount": -5.29,
+        "contracts": 20
+      },
+      "longestLosingStreak": 4,
+      "closedBy": {
+        "Profit Target": 549,
+        "Stop Loss": 236,
+        "Exited at Specified Time": 222
+      },
+      "years": {
+        "2022": 11.53,
+        "2023": 13.97,
+        "2024": 12.74,
+        "2025": 12.63,
+        "2026": 27.49
+      }
+    },
+    "P-MARGIN-H": {
+      "end": 314505.0,
+      "cagr": 29.4,
+      "maxDD": -14.37,
+      "note": "post-registration, rebuilt (addendum 1)"
+    },
+    "P-MARGIN-H-EV": {
+      "end": 295954.0,
+      "cagr": 27.64,
+      "maxDD": -14.1,
+      "note": "post-registration, rebuilt (addendum 1)"
+    },
+    "P-MARGIN-D": {
+      "end": 297412.0,
+      "cagr": 27.12,
+      "maxDD": -14.72,
+      "note": "post-registration, rebuilt (addendum 1)"
+    },
+    "P-MARGIN-D-F-S10": {
+      "end": 207986.7,
+      "cagr": 17.5,
+      "maxDD": -15.57,
+      "note": "post-registration, rebuilt (addendum 1)"
+    }
+  },
+  "benchmarks": {
+    "his window": {
+      "QQQ": {
+        "end": 239766,
+        "cagr": 21.74,
+        "maxDD": -22.77
+      },
+      "TBILL": {
+        "end": 121455,
+        "cagr": 4.47,
+        "maxDD": 0.0
+      }
+    },
+    "to date": {
+      "QQQ": {
+        "end": 221587,
+        "cagr": 19.14,
+        "maxDD": -22.77
+      },
+      "TBILL": {
+        "end": 121942,
+        "cagr": 4.46,
+        "maxDD": 0.0
+      }
+    }
+  },
+  "like_for_like": {
+    "H-C": {
+      "end_with_interest": 376745.84,
+      "cagr_with_interest": 34.76,
+      "maxDD_with_interest": -16.36,
+      "lowest_cash_left_after_margin": -161714.4,
+      "trades_with_margin_above_account": 387,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.8078,
+        "end": 213283.15,
+        "cagr": 18.57,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.7421,
+        "end": 209259.65,
+        "cagr": 18.07,
+        "capped_at_all_qqq": false
+      }
+    },
+    "H-C-EV": {
+      "end_with_interest": 367223.12,
+      "cagr_with_interest": 33.99,
+      "maxDD_with_interest": -12.89,
+      "lowest_cash_left_after_margin": -150754.0,
+      "trades_with_margin_above_account": 347,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.6213,
+        "end": 189216.7,
+        "cagr": 15.42,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.5289,
+        "end": 184024.32,
+        "cagr": 14.7,
+        "capped_at_all_qqq": false
+      }
+    },
+    "H-1": {
+      "end_with_interest": 136159.38,
+      "cagr_with_interest": 7.19,
+      "maxDD_with_interest": -1.06,
+      "lowest_cash_left_after_margin": 93741.0,
+      "trades_with_margin_above_account": 0,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.0915,
+        "end": 130222.37,
+        "cagr": 6.12,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.0644,
+        "end": 129069.3,
+        "cagr": 5.91,
+        "capped_at_all_qqq": false
+      }
+    },
+    "H-1-EV": {
+      "end_with_interest": 135632.28,
+      "cagr_with_interest": 7.1,
+      "maxDD_with_interest": -1.08,
+      "lowest_cash_left_after_margin": 93741.0,
+      "trades_with_margin_above_account": 0,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.0808,
+        "end": 129171.11,
+        "cagr": 5.93,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.0566,
+        "end": 128151.31,
+        "cagr": 5.74,
+        "capped_at_all_qqq": false
+      }
+    },
+    "D-C": {
+      "end_with_interest": 354525.13,
+      "cagr_with_interest": 32.13,
+      "maxDD_with_interest": -16.36,
+      "lowest_cash_left_after_margin": -161714.4,
+      "trades_with_margin_above_account": 411,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.8078,
+        "end": 200377.37,
+        "cagr": 16.53,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.7421,
+        "end": 195893.23,
+        "cagr": 15.96,
+        "capped_at_all_qqq": false
+      }
+    },
+    "D-C-EV": {
+      "end_with_interest": 336414.23,
+      "cagr_with_interest": 30.62,
+      "maxDD_with_interest": -17.5,
+      "lowest_cash_left_after_margin": -150754.0,
+      "trades_with_margin_above_account": 369,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.8543,
+        "end": 205440.77,
+        "cagr": 17.18,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.8007,
+        "end": 201723.39,
+        "cagr": 16.71,
+        "capped_at_all_qqq": false
+      }
+    },
+    "D-1": {
+      "end_with_interest": 136060.07,
+      "cagr_with_interest": 7.01,
+      "maxDD_with_interest": -1.27,
+      "lowest_cash_left_after_margin": 93741.0,
+      "trades_with_margin_above_account": 0,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.0915,
+        "end": 129791.4,
+        "cagr": 5.91,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.0552,
+        "end": 127447.18,
+        "cagr": 5.48,
+        "capped_at_all_qqq": false
+      }
+    },
+    "D-1-EV": {
+      "end_with_interest": 135218.01,
+      "cagr_with_interest": 6.87,
+      "maxDD_with_interest": -1.33,
+      "lowest_cash_left_after_margin": 93741.0,
+      "trades_with_margin_above_account": 0,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.0975,
+        "end": 130313.64,
+        "cagr": 6.0,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.0592,
+        "end": 127836.41,
+        "cagr": 5.56,
+        "capped_at_all_qqq": false
+      }
+    },
+    "D-C-F": {
+      "end_with_interest": 309098.02,
+      "cagr_with_interest": 28.2,
+      "maxDD_with_interest": -16.5,
+      "lowest_cash_left_after_margin": -137590.3,
+      "trades_with_margin_above_account": 395,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.8201,
+        "end": 201709.24,
+        "cagr": 16.7,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.7574,
+        "end": 197409.12,
+        "cagr": 16.15,
+        "capped_at_all_qqq": false
+      }
+    },
+    "D-C-F-S5": {
+      "end_with_interest": 275073.44,
+      "cagr_with_interest": 24.95,
+      "maxDD_with_interest": -17.13,
+      "lowest_cash_left_after_margin": -124822.0,
+      "trades_with_margin_above_account": 395,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.8566,
+        "end": 205691.99,
+        "cagr": 17.21,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.8036,
+        "end": 202016.08,
+        "cagr": 16.74,
+        "capped_at_all_qqq": false
+      }
+    },
+    "D-C-F-S10": {
+      "end_with_interest": 247811.44,
+      "cagr_with_interest": 22.12,
+      "maxDD_with_interest": -17.06,
+      "lowest_cash_left_after_margin": -108504.7,
+      "trades_with_margin_above_account": 395,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.8616,
+        "end": 206244.06,
+        "cagr": 17.28,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.8101,
+        "end": 202663.79,
+        "cagr": 16.83,
+        "capped_at_all_qqq": false
+      }
+    },
+    "D-C-EV-F": {
+      "end_with_interest": 298407.02,
+      "cagr_with_interest": 27.21,
+      "maxDD_with_interest": -17.58,
+      "lowest_cash_left_after_margin": -135602.5,
+      "trades_with_margin_above_account": 365,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.8639,
+        "end": 206494.79,
+        "cagr": 17.31,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.8131,
+        "end": 202958.76,
+        "cagr": 16.86,
+        "capped_at_all_qqq": false
+      }
+    },
+    "D-C-EV-F-S5": {
+      "end_with_interest": 263558.42,
+      "cagr_with_interest": 23.78,
+      "maxDD_with_interest": -17.66,
+      "lowest_cash_left_after_margin": -118493.1,
+      "trades_with_margin_above_account": 356,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.874,
+        "end": 207602.68,
+        "cagr": 17.45,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.8262,
+        "end": 204267.1,
+        "cagr": 17.03,
+        "capped_at_all_qqq": false
+      }
+    },
+    "D-C-EV-F-S10": {
+      "end_with_interest": 236929.14,
+      "cagr_with_interest": 20.91,
+      "maxDD_with_interest": -17.81,
+      "lowest_cash_left_after_margin": -105137.2,
+      "trades_with_margin_above_account": 349,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.8874,
+        "end": 209070.24,
+        "cagr": 17.63,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.8437,
+        "end": 206012.58,
+        "cagr": 17.25,
+        "capped_at_all_qqq": false
+      }
+    },
+    "P-MARGIN-H": {
+      "end_with_interest": 354763.26,
+      "cagr_with_interest": 32.95,
+      "maxDD_with_interest": -12.92,
+      "trades_with_margin_above_account": 0,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.6186,
+        "end": 188889.02,
+        "cagr": 15.38,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.5261,
+        "end": 183694.85,
+        "cagr": 14.66,
+        "capped_at_all_qqq": false
+      }
+    },
+    "P-MARGIN-H-EV": {
+      "end_with_interest": 331811.59,
+      "cagr_with_interest": 30.96,
+      "maxDD_with_interest": -12.58,
+      "trades_with_margin_above_account": 0,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.6068,
+        "end": 187421.02,
+        "cagr": 15.18,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.5136,
+        "end": 182221.73,
+        "cagr": 14.45,
+        "capped_at_all_qqq": false
+      }
+    },
+    "P-MARGIN-D": {
+      "end_with_interest": 339062.35,
+      "cagr_with_interest": 30.84,
+      "maxDD_with_interest": -12.92,
+      "trades_with_margin_above_account": 0,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.634,
+        "end": 181905.29,
+        "cagr": 14.08,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.5424,
+        "end": 175992.07,
+        "cagr": 13.25,
+        "capped_at_all_qqq": false
+      }
+    },
+    "P-MARGIN-D-F-S10": {
+      "end_with_interest": 242407.39,
+      "cagr_with_interest": 21.52,
+      "maxDD_with_interest": -13.22,
+      "trades_with_margin_above_account": 0,
+      "qqq_mix_same_dd": {
+        "qqq_share": 0.6715,
+        "end": 185827.69,
+        "cagr": 14.62,
+        "capped_at_all_qqq": false
+      },
+      "qqq_hold_same_dd": {
+        "qqq_share": 0.5832,
+        "end": 180052.43,
+        "cagr": 13.82,
+        "capped_at_all_qqq": false
+      }
+    }
+  },
+  "post_registration": {
+    "P-MARGIN-H": {
+      "built_from": "H-C",
+      "check": "flat $10,000 rebuild = OptionOmega $336,151.00",
+      "days_capped_by_margin": 418,
+      "end": 314505.0,
+      "cagr": 29.4,
+      "maxDD_at_closes": -14.37,
+      "trades": 1068,
+      "avg_contracts": 17.3,
+      "years": {
+        "2022": 17.89,
+        "2023": 31.77,
+        "2024": 28.32,
+        "2025": 31.06,
+        "2026": 20.38
+      }
+    },
+    "P-MARGIN-H-EV": {
+      "built_from": "H-C-EV",
+      "check": "flat $10,000 rebuild = OptionOmega $330,941.00",
+      "days_capped_by_margin": 385,
+      "end": 295954.0,
+      "cagr": 27.64,
+      "maxDD_at_closes": -14.1,
+      "trades": 985,
+      "avg_contracts": 15.3,
+      "years": {
+        "2022": 15.81,
+        "2023": 23.55,
+        "2024": 22.05,
+        "2025": 23.23,
+        "2026": 37.53
+      }
+    },
+    "P-MARGIN-D": {
+      "built_from": "D-C",
+      "check": "flat $10,000 rebuild = OptionOmega $312,459.00",
+      "days_capped_by_margin": 442,
+      "end": 297412.0,
+      "cagr": 27.12,
+      "maxDD_at_closes": -14.72,
+      "trades": 1092,
+      "avg_contracts": 17.4,
+      "years": {
+        "2022": 17.89,
+        "2023": 31.77,
+        "2024": 28.32,
+        "2025": 31.06,
+        "2026": 13.84
+      }
+    },
+    "P-MARGIN-D-F-S10": {
+      "built_from": "D-C-F-S10",
+      "check": "flat $10,000 rebuild = OptionOmega $213,227.90",
+      "days_capped_by_margin": 442,
+      "end": 207986.7,
+      "cagr": 17.5,
+      "maxDD_at_closes": -15.57,
+      "trades": 1092,
+      "avg_contracts": 14.2,
+      "years": {
+        "2022": 14.35,
+        "2023": 20.54,
+        "2024": 17.61,
+        "2025": 20.02,
+        "2026": 6.9
+      }
+    }
+  }
+}

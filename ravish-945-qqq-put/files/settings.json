@@ -1,0 +1,555 @@
+{
+ "D-1-EV": {
+  "underlying": "QQQ",
+  "startingFunds": 100000,
+  "rangeStart": "2022-05-16",
+  "rangeEnd": "2026-11-27",
+  "entryTime": "09:45:00",
+  "maxOpenTrades": 1,
+  "openingFees": 0,
+  "closingFees": 0,
+  "entrySlippage": 0,
+  "exitSlippage": 0,
+  "stopLossSlippage": 0.0,
+  "allocationPercentage": 100,
+  "useExactDte": true,
+  "legs": [
+   {
+    "id": "sp",
+    "type": "Put",
+    "buySell": "Sell",
+    "quantity": 1,
+    "metricType": "Delta",
+    "delta": 30,
+    "daysToExpiration": 0
+   }
+  ],
+  "exitConditions": [
+   {
+    "id": "all",
+    "legIds": [],
+    "profitType": "Percentage",
+    "lossType": "Percentage",
+    "maxProfit": 95,
+    "maxLoss": 200,
+    "exitAtDte": 0,
+    "exitTime": "15:45:00"
+   }
+  ],
+  "maxContractsPerTrade": 1,
+  "blackoutDays": "2022-06-10,2022-06-15,2022-07-13,2022-07-27,2022-08-10,2022-09-13,2022-09-21,2022-10-13,2022-11-02,2022-11-10,2022-12-13,2022-12-14,2023-01-12,2023-02-01,2023-02-14,2023-03-14,2023-03-22,2023-04-12,2023-05-03,2023-05-10,2023-06-13,2023-06-14,2023-07-12,2023-07-26,2023-08-10,2023-09-13,2023-09-20,2023-10-12,2023-11-01,2023-11-14,2023-12-12,2023-12-13,2024-01-11,2024-01-31,2024-02-13,2024-03-12,2024-03-20,2024-04-10,2024-05-01,2024-05-15,2024-06-12,2024-06-12,2024-07-11,2024-07-31,2024-08-14,2024-09-11,2024-09-18,2024-10-10,2024-11-07,2024-11-13,2024-12-11,2024-12-18,2025-01-15,2025-01-29,2025-02-12,2025-03-12,2025-03-19,2025-04-10,2025-05-07,2025-05-13,2025-06-11,2025-06-18,2025-07-15,2025-07-30,2025-08-12,2025-09-11,2025-09-17,2025-10-24,2025-10-29,2025-12-10,2025-12-18,2026-01-13,2026-01-28,2026-02-13,2026-03-11,2026-03-18,2026-04-10,2026-04-29,2026-05-12,2026-06-10,2026-06-17,2026-07-14,2026-07-29,2026-08-12,2026-09-11,2026-09-16,2026-10-14,2026-10-28,2026-11-10"
+ },
+ "D-1": {
+  "underlying": "QQQ",
+  "startingFunds": 100000,
+  "rangeStart": "2022-05-16",
+  "rangeEnd": "2026-11-27",
+  "entryTime": "09:45:00",
+  "maxOpenTrades": 1,
+  "openingFees": 0,
+  "closingFees": 0,
+  "entrySlippage": 0,
+  "exitSlippage": 0,
+  "stopLossSlippage": 0.0,
+  "allocationPercentage": 100,
+  "useExactDte": true,
+  "legs": [
+   {
+    "id": "sp",
+    "type": "Put",
+    "buySell": "Sell",
+    "quantity": 1,
+    "metricType": "Delta",
+    "delta": 30,
+    "daysToExpiration": 0
+   }
+  ],
+  "exitConditions": [
+   {
+    "id": "all",
+    "legIds": [],
+    "profitType": "Percentage",
+    "lossType": "Percentage",
+    "maxProfit": 95,
+    "maxLoss": 200,
+    "exitAtDte": 0,
+    "exitTime": "15:45:00"
+   }
+  ],
+  "maxContractsPerTrade": 1
+ },
+ "D-C-EV-F-S10": {
+  "underlying": "QQQ",
+  "startingFunds": 100000,
+  "rangeStart": "2022-05-16",
+  "rangeEnd": "2026-11-27",
+  "entryTime": "09:45:00",
+  "maxOpenTrades": 1,
+  "openingFees": 0.65,
+  "closingFees": 0.65,
+  "entrySlippage": 0,
+  "exitSlippage": 0,
+  "stopLossSlippage": 0.1,
+  "allocationPercentage": 100,
+  "useExactDte": true,
+  "legs": [
+   {
+    "id": "sp",
+    "type": "Put",
+    "buySell": "Sell",
+    "quantity": 1,
+    "metricType": "Delta",
+    "delta": 30,
+    "daysToExpiration": 0
+   }
+  ],
+  "exitConditions": [
+   {
+    "id": "all",
+    "legIds": [],
+    "profitType": "Percentage",
+    "lossType": "Percentage",
+    "maxProfit": 95,
+    "maxLoss": 200,
+    "exitAtDte": 0,
+    "exitTime": "15:45:00"
+   }
+  ],
+  "capitalPerContract": 10000,
+  "blackoutDays": "2022-06-10,2022-06-15,2022-07-13,2022-07-27,2022-08-10,2022-09-13,2022-09-21,2022-10-13,2022-11-02,2022-11-10,2022-12-13,2022-12-14,2023-01-12,2023-02-01,2023-02-14,2023-03-14,2023-03-22,2023-04-12,2023-05-03,2023-05-10,2023-06-13,2023-06-14,2023-07-12,2023-07-26,2023-08-10,2023-09-13,2023-09-20,2023-10-12,2023-11-01,2023-11-14,2023-12-12,2023-12-13,2024-01-11,2024-01-31,2024-02-13,2024-03-12,2024-03-20,2024-04-10,2024-05-01,2024-05-15,2024-06-12,2024-06-12,2024-07-11,2024-07-31,2024-08-14,2024-09-11,2024-09-18,2024-10-10,2024-11-07,2024-11-13,2024-12-11,2024-12-18,2025-01-15,2025-01-29,2025-02-12,2025-03-12,2025-03-19,2025-04-10,2025-05-07,2025-05-13,2025-06-11,2025-06-18,2025-07-15,2025-07-30,2025-08-12,2025-09-11,2025-09-17,2025-10-24,2025-10-29,2025-12-10,2025-12-18,2026-01-13,2026-01-28,2026-02-13,2026-03-11,2026-03-18,2026-04-10,2026-04-29,2026-05-12,2026-06-10,2026-06-17,2026-07-14,2026-07-29,2026-08-12,2026-09-11,2026-09-16,2026-10-14,2026-10-28,2026-11-10"
+ },
+ "D-C-EV-F-S5": {
+  "underlying": "QQQ",
+  "startingFunds": 100000,
+  "rangeStart": "2022-05-16",
+  "rangeEnd": "2026-11-27",
+  "entryTime": "09:45:00",
+  "maxOpenTrades": 1,
+  "openingFees": 0.65,
+  "closingFees": 0.65,
+  "entrySlippage": 0,
+  "exitSlippage": 0,
+  "stopLossSlippage": 0.05,
+  "allocationPercentage": 100,
+  "useExactDte": true,
+  "legs": [
+   {
+    "id": "sp",
+    "type": "Put",
+    "buySell": "Sell",
+    "quantity": 1,
+    "metricType": "Delta",
+    "delta": 30,
+    "daysToExpiration": 0
+   }
+  ],
+  "exitConditions": [
+   {
+    "id": "all",
+    "legIds": [],
+    "profitType": "Percentage",
+    "lossType": "Percentage",
+    "maxProfit": 95,
+    "maxLoss": 200,
+    "exitAtDte": 0,
+    "exitTime": "15:45:00"
+   }
+  ],
+  "capitalPerContract": 10000,
+  "blackoutDays": "2022-06-10,2022-06-15,2022-07-13,2022-07-27,2022-08-10,2022-09-13,2022-09-21,2022-10-13,2022-11-02,2022-11-10,2022-12-13,2022-12-14,2023-01-12,2023-02-01,2023-02-14,2023-03-14,2023-03-22,2023-04-12,2023-05-03,2023-05-10,2023-06-13,2023-06-14,2023-07-12,2023-07-26,2023-08-10,2023-09-13,2023-09-20,2023-10-12,2023-11-01,2023-11-14,2023-12-12,2023-12-13,2024-01-11,2024-01-31,2024-02-13,2024-03-12,2024-03-20,2024-04-10,2024-05-01,2024-05-15,2024-06-12,2024-06-12,2024-07-11,2024-07-31,2024-08-14,2024-09-11,2024-09-18,2024-10-10,2024-11-07,2024-11-13,2024-12-11,2024-12-18,2025-01-15,2025-01-29,2025-02-12,2025-03-12,2025-03-19,2025-04-10,2025-05-07,2025-05-13,2025-06-11,2025-06-18,2025-07-15,2025-07-30,2025-08-12,2025-09-11,2025-09-17,2025-10-24,2025-10-29,2025-12-10,2025-12-18,2026-01-13,2026-01-28,2026-02-13,2026-03-11,2026-03-18,2026-04-10,2026-04-29,2026-05-12,2026-06-10,2026-06-17,2026-07-14,2026-07-29,2026-08-12,2026-09-11,2026-09-16,2026-10-14,2026-10-28,2026-11-10"
+ },
+ "D-C-EV-F": {
+  "underlying": "QQQ",
+  "startingFunds": 100000,
+  "rangeStart": "2022-05-16",
+  "rangeEnd": "2026-11-27",
+  "entryTime": "09:45:00",
+  "maxOpenTrades": 1,
+  "openingFees": 0.65,
+  "closingFees": 0.65,
+  "entrySlippage": 0,
+  "exitSlippage": 0,
+  "stopLossSlippage": 0.0,
+  "allocationPercentage": 100,
+  "useExactDte": true,
+  "legs": [
+   {
+    "id": "sp",
+    "type": "Put",
+    "buySell": "Sell",
+    "quantity": 1,
+    "metricType": "Delta",
+    "delta": 30,
+    "daysToExpiration": 0
+   }
+  ],
+  "exitConditions": [
+   {
+    "id": "all",
+    "legIds": [],
+    "profitType": "Percentage",
+    "lossType": "Percentage",
+    "maxProfit": 95,
+    "maxLoss": 200,
+    "exitAtDte": 0,
+    "exitTime": "15:45:00"
+   }
+  ],
+  "capitalPerContract": 10000,
+  "blackoutDays": "2022-06-10,2022-06-15,2022-07-13,2022-07-27,2022-08-10,2022-09-13,2022-09-21,2022-10-13,2022-11-02,2022-11-10,2022-12-13,2022-12-14,2023-01-12,2023-02-01,2023-02-14,2023-03-14,2023-03-22,2023-04-12,2023-05-03,2023-05-10,2023-06-13,2023-06-14,2023-07-12,2023-07-26,2023-08-10,2023-09-13,2023-09-20,2023-10-12,2023-11-01,2023-11-14,2023-12-12,2023-12-13,2024-01-11,2024-01-31,2024-02-13,2024-03-12,2024-03-20,2024-04-10,2024-05-01,2024-05-15,2024-06-12,2024-06-12,2024-07-11,2024-07-31,2024-08-14,2024-09-11,2024-09-18,2024-10-10,2024-11-07,2024-11-13,2024-12-11,2024-12-18,2025-01-15,2025-01-29,2025-02-12,2025-03-12,2025-03-19,2025-04-10,2025-05-07,2025-05-13,2025-06-11,2025-06-18,2025-07-15,2025-07-30,2025-08-12,2025-09-11,2025-09-17,2025-10-24,2025-10-29,2025-12-10,2025-12-18,2026-01-13,2026-01-28,2026-02-13,2026-03-11,2026-03-18,2026-04-10,2026-04-29,2026-05-12,2026-06-10,2026-06-17,2026-07-14,2026-07-29,2026-08-12,2026-09-11,2026-09-16,2026-10-14,2026-10-28,2026-11-10"
+ },
+ "D-C-EV": {
+  "underlying": "QQQ",
+  "startingFunds": 100000,
+  "rangeStart": "2022-05-16",
+  "rangeEnd": "2026-11-27",
+  "entryTime": "09:45:00",
+  "maxOpenTrades": 1,
+  "openingFees": 0,
+  "closingFees": 0,
+  "entrySlippage": 0,
+  "exitSlippage": 0,
+  "stopLossSlippage": 0.0,
+  "allocationPercentage": 100,
+  "useExactDte": true,
+  "legs": [
+   {
+    "id": "sp",
+    "type": "Put",
+    "buySell": "Sell",
+    "quantity": 1,
+    "metricType": "Delta",
+    "delta": 30,
+    "daysToExpiration": 0
+   }
+  ],
+  "exitConditions": [
+   {
+    "id": "all",
+    "legIds": [],
+    "profitType": "Percentage",
+    "lossType": "Percentage",
+    "maxProfit": 95,
+    "maxLoss": 200,
+    "exitAtDte": 0,
+    "exitTime": "15:45:00"
+   }
+  ],
+  "capitalPerContract": 10000,
+  "blackoutDays": "2022-06-10,2022-06-15,2022-07-13,2022-07-27,2022-08-10,2022-09-13,2022-09-21,2022-10-13,2022-11-02,2022-11-10,2022-12-13,2022-12-14,2023-01-12,2023-02-01,2023-02-14,2023-03-14,2023-03-22,2023-04-12,2023-05-03,2023-05-10,2023-06-13,2023-06-14,2023-07-12,2023-07-26,2023-08-10,2023-09-13,2023-09-20,2023-10-12,2023-11-01,2023-11-14,2023-12-12,2023-12-13,2024-01-11,2024-01-31,2024-02-13,2024-03-12,2024-03-20,2024-04-10,2024-05-01,2024-05-15,2024-06-12,2024-06-12,2024-07-11,2024-07-31,2024-08-14,2024-09-11,2024-09-18,2024-10-10,2024-11-07,2024-11-13,2024-12-11,2024-12-18,2025-01-15,2025-01-29,2025-02-12,2025-03-12,2025-03-19,2025-04-10,2025-05-07,2025-05-13,2025-06-11,2025-06-18,2025-07-15,2025-07-30,2025-08-12,2025-09-11,2025-09-17,2025-10-24,2025-10-29,2025-12-10,2025-12-18,2026-01-13,2026-01-28,2026-02-13,2026-03-11,2026-03-18,2026-04-10,2026-04-29,2026-05-12,2026-06-10,2026-06-17,2026-07-14,2026-07-29,2026-08-12,2026-09-11,2026-09-16,2026-10-14,2026-10-28,2026-11-10"
+ },
+ "D-C-F-S10": {
+  "underlying": "QQQ",
+  "startingFunds": 100000,
+  "rangeStart": "2022-05-16",
+  "rangeEnd": "2026-11-27",
+  "entryTime": "09:45:00",
+  "maxOpenTrades": 1,
+  "openingFees": 0.65,
+  "closingFees": 0.65,
+  "entrySlippage": 0,
+  "exitSlippage": 0,
+  "stopLossSlippage": 0.1,
+  "allocationPercentage": 100,
+  "useExactDte": true,
+  "legs": [
+   {
+    "id": "sp",
+    "type": "Put",
+    "buySell": "Sell",
+    "quantity": 1,
+    "metricType": "Delta",
+    "delta": 30,
+    "daysToExpiration": 0
+   }
+  ],
+  "exitConditions": [
+   {
+    "id": "all",
+    "legIds": [],
+    "profitType": "Percentage",
+    "lossType": "Percentage",
+    "maxProfit": 95,
+    "maxLoss": 200,
+    "exitAtDte": 0,
+    "exitTime": "15:45:00"
+   }
+  ],
+  "capitalPerContract": 10000
+ },
+ "D-C-F-S5": {
+  "underlying": "QQQ",
+  "startingFunds": 100000,
+  "rangeStart": "2022-05-16",
+  "rangeEnd": "2026-11-27",
+  "entryTime": "09:45:00",
+  "maxOpenTrades": 1,
+  "openingFees": 0.65,
+  "closingFees": 0.65,
+  "entrySlippage": 0,
+  "exitSlippage": 0,
+  "stopLossSlippage": 0.05,
+  "allocationPercentage": 100,
+  "useExactDte": true,
+  "legs": [
+   {
+    "id": "sp",
+    "type": "Put",
+    "buySell": "Sell",
+    "quantity": 1,
+    "metricType": "Delta",
+    "delta": 30,
+    "daysToExpiration": 0
+   }
+  ],
+  "exitConditions": [
+   {
+    "id": "all",
+    "legIds": [],
+    "profitType": "Percentage",
+    "lossType": "Percentage",
+    "maxProfit": 95,
+    "maxLoss": 200,
+    "exitAtDte": 0,
+    "exitTime": "15:45:00"
+   }
+  ],
+  "capitalPerContract": 10000
+ },
+ "D-C-F": {
+  "underlying": "QQQ",
+  "startingFunds": 100000,
+  "rangeStart": "2022-05-16",
+  "rangeEnd": "2026-11-27",
+  "entryTime": "09:45:00",
+  "maxOpenTrades": 1,
+  "openingFees": 0.65,
+  "closingFees": 0.65,
+  "entrySlippage": 0,
+  "exitSlippage": 0,
+  "stopLossSlippage": 0.0,
+  "allocationPercentage": 100,
+  "useExactDte": true,
+  "legs": [
+   {
+    "id": "sp",
+    "type": "Put",
+    "buySell": "Sell",
+    "quantity": 1,
+    "metricType": "Delta",
+    "delta": 30,
+    "daysToExpiration": 0
+   }
+  ],
+  "exitConditions": [
+   {
+    "id": "all",
+    "legIds": [],
+    "profitType": "Percentage",
+    "lossType": "Percentage",
+    "maxProfit": 95,
+    "maxLoss": 200,
+    "exitAtDte": 0,
+    "exitTime": "15:45:00"
+   }
+  ],
+  "capitalPerContract": 10000
+ },
+ "D-C": {
+  "underlying": "QQQ",
+  "startingFunds": 100000,
+  "rangeStart": "2022-05-16",
+  "rangeEnd": "2026-11-27",
+  "entryTime": "09:45:00",
+  "maxOpenTrades": 1,
+  "openingFees": 0,
+  "closingFees": 0,
+  "entrySlippage": 0,
+  "exitSlippage": 0,
+  "stopLossSlippage": 0.0,
+  "allocationPercentage": 100,
+  "useExactDte": true,
+  "legs": [
+   {
+    "id": "sp",
+    "type": "Put",
+    "buySell": "Sell",
+    "quantity": 1,
+    "metricType": "Delta",
+    "delta": 30,
+    "daysToExpiration": 0
+   }
+  ],
+  "exitConditions": [
+   {
+    "id": "all",
+    "legIds": [],
+    "profitType": "Percentage",
+    "lossType": "Percentage",
+    "maxProfit": 95,
+    "maxLoss": 200,
+    "exitAtDte": 0,
+    "exitTime": "15:45:00"
+   }
+  ],
+  "capitalPerContract": 10000
+ },
+ "H-1-EV": {
+  "underlying": "QQQ",
+  "startingFunds": 100000,
+  "rangeStart": "2022-05-16",
+  "rangeEnd": "2026-10-23",
+  "entryTime": "09:45:00",
+  "maxOpenTrades": 1,
+  "openingFees": 0,
+  "closingFees": 0,
+  "entrySlippage": 0,
+  "exitSlippage": 0,
+  "stopLossSlippage": 0.0,
+  "allocationPercentage": 100,
+  "useExactDte": true,
+  "legs": [
+   {
+    "id": "sp",
+    "type": "Put",
+    "buySell": "Sell",
+    "quantity": 1,
+    "metricType": "Delta",
+    "delta": 30,
+    "daysToExpiration": 0
+   }
+  ],
+  "exitConditions": [
+   {
+    "id": "all",
+    "legIds": [],
+    "profitType": "Percentage",
+    "lossType": "Percentage",
+    "maxProfit": 95,
+    "maxLoss": 200,
+    "exitAtDte": 0,
+    "exitTime": "15:45:00"
+   }
+  ],
+  "maxContractsPerTrade": 1,
+  "blackoutDays": "2022-06-10,2022-06-15,2022-07-13,2022-07-27,2022-08-10,2022-09-13,2022-09-21,2022-10-13,2022-11-02,2022-11-10,2022-12-13,2022-12-14,2023-01-12,2023-02-01,2023-02-14,2023-03-14,2023-03-22,2023-04-12,2023-05-03,2023-05-10,2023-06-13,2023-06-14,2023-07-12,2023-07-26,2023-08-10,2023-09-13,2023-09-20,2023-10-12,2023-11-01,2023-11-14,2023-12-12,2023-12-13,2024-01-11,2024-01-31,2024-02-13,2024-03-12,2024-03-20,2024-04-10,2024-05-01,2024-05-15,2024-06-12,2024-06-12,2024-07-11,2024-07-31,2024-08-14,2024-09-11,2024-09-18,2024-10-10,2024-11-07,2024-11-13,2024-12-11,2024-12-18,2025-01-15,2025-01-29,2025-02-12,2025-03-12,2025-03-19,2025-04-10,2025-05-07,2025-05-13,2025-06-11,2025-06-18,2025-07-15,2025-07-30,2025-08-12,2025-09-11,2025-09-17,2025-10-24,2025-10-29,2025-12-10,2025-12-18,2026-01-13,2026-01-28,2026-02-13,2026-03-11,2026-03-18,2026-04-10,2026-04-29,2026-05-12,2026-06-10,2026-06-17,2026-07-14,2026-07-29,2026-08-12,2026-09-11,2026-09-16,2026-10-14"
+ },
+ "H-1": {
+  "underlying": "QQQ",
+  "startingFunds": 100000,
+  "rangeStart": "2022-05-16",
+  "rangeEnd": "2026-10-23",
+  "entryTime": "09:45:00",
+  "maxOpenTrades": 1,
+  "openingFees": 0,
+  "closingFees": 0,
+  "entrySlippage": 0,
+  "exitSlippage": 0,
+  "stopLossSlippage": 0.0,
+  "allocationPercentage": 100,
+  "useExactDte": true,
+  "legs": [
+   {
+    "id": "sp",
+    "type": "Put",
+    "buySell": "Sell",
+    "quantity": 1,
+    "metricType": "Delta",
+    "delta": 30,
+    "daysToExpiration": 0
+   }
+  ],
+  "exitConditions": [
+   {
+    "id": "all",
+    "legIds": [],
+    "profitType": "Percentage",
+    "lossType": "Percentage",
+    "maxProfit": 95,
+    "maxLoss": 200,
+    "exitAtDte": 0,
+    "exitTime": "15:45:00"
+   }
+  ],
+  "maxContractsPerTrade": 1
+ },
+ "H-C-EV": {
+  "underlying": "QQQ",
+  "startingFunds": 100000,
+  "rangeStart": "2022-05-16",
+  "rangeEnd": "2026-10-23",
+  "entryTime": "09:45:00",
+  "maxOpenTrades": 1,
+  "openingFees": 0,
+  "closingFees": 0,
+  "entrySlippage": 0,
+  "exitSlippage": 0,
+  "stopLossSlippage": 0.0,
+  "allocationPercentage": 100,
+  "useExactDte": true,
+  "legs": [
+   {
+    "id": "sp",
+    "type": "Put",
+    "buySell": "Sell",
+    "quantity": 1,
+    "metricType": "Delta",
+    "delta": 30,
+    "daysToExpiration": 0
+   }
+  ],
+  "exitConditions": [
+   {
+    "id": "all",
+    "legIds": [],
+    "profitType": "Percentage",
+    "lossType": "Percentage",
+    "maxProfit": 95,
+    "maxLoss": 200,
+    "exitAtDte": 0,
+    "exitTime": "15:45:00"
+   }
+  ],
+  "capitalPerContract": 10000,
+  "blackoutDays": "2022-06-10,2022-06-15,2022-07-13,2022-07-27,2022-08-10,2022-09-13,2022-09-21,2022-10-13,2022-11-02,2022-11-10,2022-12-13,2022-12-14,2023-01-12,2023-02-01,2023-02-14,2023-03-14,2023-03-22,2023-04-12,2023-05-03,2023-05-10,2023-06-13,2023-06-14,2023-07-12,2023-07-26,2023-08-10,2023-09-13,2023-09-20,2023-10-12,2023-11-01,2023-11-14,2023-12-12,2023-12-13,2024-01-11,2024-01-31,2024-02-13,2024-03-12,2024-03-20,2024-04-10,2024-05-01,2024-05-15,2024-06-12,2024-06-12,2024-07-11,2024-07-31,2024-08-14,2024-09-11,2024-09-18,2024-10-10,2024-11-07,2024-11-13,2024-12-11,2024-12-18,2025-01-15,2025-01-29,2025-02-12,2025-03-12,2025-03-19,2025-04-10,2025-05-07,2025-05-13,2025-06-11,2025-06-18,2025-07-15,2025-07-30,2025-08-12,2025-09-11,2025-09-17,2025-10-24,2025-10-29,2025-12-10,2025-12-18,2026-01-13,2026-01-28,2026-02-13,2026-03-11,2026-03-18,2026-04-10,2026-04-29,2026-05-12,2026-06-10,2026-06-17,2026-07-14,2026-07-29,2026-08-12,2026-09-11,2026-09-16,2026-10-14"
+ },
+ "H-C": {
+  "underlying": "QQQ",
+  "startingFunds": 100000,
+  "rangeStart": "2022-05-16",
+  "rangeEnd": "2026-10-23",
+  "entryTime": "09:45:00",
+  "maxOpenTrades": 1,
+  "openingFees": 0,
+  "closingFees": 0,
+  "entrySlippage": 0,
+  "exitSlippage": 0,
+  "stopLossSlippage": 0.0,
+  "allocationPercentage": 100,
+  "useExactDte": true,
+  "legs": [
+   {
+    "id": "sp",
+    "type": "Put",
+    "buySell": "Sell",
+    "quantity": 1,
+    "metricType": "Delta",
+    "delta": 30,
+    "daysToExpiration": 0
+   }
+  ],
+  "exitConditions": [
+   {
+    "id": "all",
+    "legIds": [],
+    "profitType": "Percentage",
+    "lossType": "Percentage",
+    "maxProfit": 95,
+    "maxLoss": 200,
+    "exitAtDte": 0,
+    "exitTime": "15:45:00"
+   }
+  ],
+  "capitalPerContract": 10000
+ }
+}
